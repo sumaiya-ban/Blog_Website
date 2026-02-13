@@ -1,0 +1,203 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|c:\\users\\hp\\source\\office projects\\bupractice\\blogweb\\blogweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|solutionrelative:blogweb\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|c:\\users\\hp\\source\\office projects\\bupractice\\blogweb\\blogweb\\views\\shared\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|solutionrelative:blogweb\\views\\shared\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|c:\\users\\hp\\source\\office projects\\bupractice\\blogweb\\blogweb\\migrations\\20260212180118_seedinginitialdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|solutionrelative:blogweb\\migrations\\20260212180118_seedinginitialdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|c:\\users\\hp\\source\\office projects\\bupractice\\blogweb\\blogweb\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|solutionrelative:blogweb\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|c:\\users\\hp\\source\\office projects\\bupractice\\blogweb\\blogweb\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|solutionrelative:blogweb\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|c:\\users\\hp\\source\\office projects\\bupractice\\blogweb\\blogweb\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|solutionrelative:blogweb\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|c:\\users\\hp\\source\\office projects\\bupractice\\blogweb\\blogweb\\migrations\\20260212164831_createinitialdatabasetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|solutionrelative:blogweb\\migrations\\20260212164831_createinitialdatabasetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|c:\\users\\hp\\source\\office projects\\bupractice\\blogweb\\blogweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|solutionrelative:blogweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|c:\\users\\hp\\source\\office projects\\bupractice\\blogweb\\blogweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|solutionrelative:blogweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|c:\\users\\hp\\source\\office projects\\bupractice\\blogweb\\blogweb\\blogweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|solutionrelative:blogweb\\blogweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|c:\\users\\hp\\source\\office projects\\bupractice\\blogweb\\blogweb\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CD09635-42DF-4818-BD5B-D684C2849D68}|Blogweb\\Blogweb.csproj|solutionrelative:blogweb\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Navbar.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Views\\Shared\\_Navbar.cshtml",
+              "RelativeDocumentMoniker": "Blogweb\\Views\\Shared\\_Navbar.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Views\\Shared\\_Navbar.cshtml*",
+              "RelativeToolTip": "Blogweb\\Views\\Shared\\_Navbar.cshtml*",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwCgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T05:18:55.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Blogweb\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Views\\Shared\\_Layout.cshtml*",
+              "RelativeToolTip": "Blogweb\\Views\\Shared\\_Layout.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T04:07:20.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260212180118_SeedingInitialData.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Migrations\\20260212180118_SeedingInitialData.cs",
+              "RelativeDocumentMoniker": "Blogweb\\Migrations\\20260212180118_SeedingInitialData.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Migrations\\20260212180118_SeedingInitialData.cs",
+              "RelativeToolTip": "Blogweb\\Migrations\\20260212180118_SeedingInitialData.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T18:01:19.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260212164831_CreateInitialDatabaseTable.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Migrations\\20260212164831_CreateInitialDatabaseTable.cs",
+              "RelativeDocumentMoniker": "Blogweb\\Migrations\\20260212164831_CreateInitialDatabaseTable.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Migrations\\20260212164831_CreateInitialDatabaseTable.cs",
+              "RelativeToolTip": "Blogweb\\Migrations\\20260212164831_CreateInitialDatabaseTable.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T16:48:32.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Blogweb\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Blogweb\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T15:56:53.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Blogweb\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Models\\Category.cs",
+              "RelativeToolTip": "Blogweb\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T05:20:38.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "Blogweb\\Models\\Post.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Models\\Post.cs",
+              "RelativeToolTip": "Blogweb\\Models\\Post.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:24:50.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\appsettings.json",
+              "RelativeDocumentMoniker": "Blogweb\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\appsettings.json",
+              "RelativeToolTip": "Blogweb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-12T15:57:38.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Program.cs",
+              "RelativeDocumentMoniker": "Blogweb\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Program.cs",
+              "RelativeToolTip": "Blogweb\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T15:56:57.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Blogweb.csproj",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Blogweb.csproj",
+              "RelativeDocumentMoniker": "Blogweb\\Blogweb.csproj",
+              "ToolTip": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Blogweb.csproj",
+              "RelativeToolTip": "Blogweb\\Blogweb.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-12T15:56:51.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "Blogweb\\Models\\Comment.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\Office projects\\BUPractice\\Blogweb\\Blogweb\\Models\\Comment.cs",
+              "RelativeToolTip": "Blogweb\\Models\\Comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T05:27:27.955Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
